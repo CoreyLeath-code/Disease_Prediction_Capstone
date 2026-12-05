@@ -3,7 +3,7 @@
 # Keep Python 3.10 API/quality tests compatible without the Streamlit runtime.
 pytest==9.2.0
 pytest-cov==7.1.0
-httpx==0.28.1
+httpx==0.29.0
 ruff==0.17.6
 mypy==2.4.1
 bandit==1.8.2
