@@ -1,2 +1,2 @@
 # Optional hosted RAG backend; install with the normal runtime requirements.
-pinecone>=10.3.0
+pinecone>=11.0.0
